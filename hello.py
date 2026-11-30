@@ -21,3 +21,4 @@ day = "three"
 print("I eat %d apples. so I was sick for %s days." %(number, day))
 
 print("%-10sjane" % "hi")
+print("%0.4f" %3.42123434)
