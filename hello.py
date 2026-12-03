@@ -425,74 +425,74 @@ a = {'name':'pay', 'phone':'0119993323', 'birth':'1118'}
 # print(a)
 # print(b)
 
-# 연습문제
+# # 연습문제
 
-# 평균 점수 구하기
-a = 80
-b = 75
-c = 55
-print((a+b+c)/3)
+# # 평균 점수 구하기
+# a = 80
+# b = 75
+# c = 55
+# print((a+b+c)/3)
 
-# 홀수 짝수 판별
-if 13 % 2 == 0:
-    print("짝수")
-else:
-    print("홀수")
+# # 홀수 짝수 판별
+# if 13 % 2 == 0:
+#     print("짝수")
+# else:
+#     print("홀수")
 
-# 주민등록번호 출력
-pin = "881120-1068234"
-yyyymmdd = pin[:6]
-print(yyyymmdd)
-num = pin[7:]
-print(num)
+# # 주민등록번호 출력
+# pin = "881120-1068234"
+# yyyymmdd = pin[:6]
+# print(yyyymmdd)
+# num = pin[7:]
+# print(num)
 
-#주민등록번호 성별 출력
-print(pin[7])
+# #주민등록번호 성별 출력
+# print(pin[7])
 
-# replace를 통한 변경
-a = "a:b:c:d"
-b = a.replace(':','#')
-print(b)
+# # replace를 통한 변경
+# a = "a:b:c:d"
+# b = a.replace(':','#')
+# print(b)
 
-#리스트의 내장함수
-a = [1, 3, 5, 4, 2]
-a.sort()
-a.reverse()
-print(a)
+# #리스트의 내장함수
+# a = [1, 3, 5, 4, 2]
+# a.sort()
+# a.reverse()
+# print(a)
 
-# 리스트를 문자열로 출력 !!join 사용!!
-a = ['Life', 'is', 'too', 'short']
-result = " ".join(a)
-print(result)
+# # 리스트를 문자열로 출력 !!join 사용!!
+# a = ['Life', 'is', 'too', 'short']
+# result = " ".join(a)
+# print(result)
 
-# 튜플에 값 4 추가
-a = (1, 2, 3)
-a = a + (4, )
-print(a)
+# # 튜플에 값 4 추가
+# a = (1, 2, 3)
+# a = a + (4, )
+# print(a)
 
-# 딕셔너리 오류 !!딕셔너리 오류!!
-a = dict()
-# a['name'] = 'python'
-# a[('a',)] = 'python'
-# a[[1]] = 'python' #오류 : 딕셔너리 자료형이 변경할 수 없는 키여야함
-# a[250] = 'python'
-print(a)
+# # 딕셔너리 오류 !!딕셔너리 오류!!
+# a = dict()
+# # a['name'] = 'python'
+# # a[('a',)] = 'python'
+# # a[[1]] = 'python' #오류 : 딕셔너리 자료형이 변경할 수 없는 키여야함
+# # a[250] = 'python'
+# print(a)
 
-# 딕셔너리 a에서 'B'에 해당되는 값 추출
-a = {'A':90, 'B': 80, 'C': 70}
-result = a.pop('B')
-print(a)
-print(result)
+# # 딕셔너리 a에서 'B'에 해당되는 값 추출
+# a = {'A':90, 'B': 80, 'C': 70}
+# result = a.pop('B')
+# print(a)
+# print(result)
 
-# 중복 숫자 제거
-a = [1, 1, 1, 2, 2, 3, 3, 3, 4, 4, 5]
-aSet = set(a)
-print(aSet) # {1, 2, 3, 4, 5} 집합자료형
-b = list(aSet) 
-print(b) # [1, 2, 3, 4, 5] 리스트자료형
+# # 중복 숫자 제거
+# a = [1, 1, 1, 2, 2, 3, 3, 3, 4, 4, 5]
+# aSet = set(a)
+# print(aSet) # {1, 2, 3, 4, 5} 집합자료형
+# b = list(aSet) 
+# print(b) # [1, 2, 3, 4, 5] 리스트자료형
 
-# 같은 리스트를 참조하기 때문에
-a = b = [1, 2, 3]
-a[1] = 4
-print(a)
-print(b)
+# # 같은 리스트를 참조하기 때문에
+# a = b = [1, 2, 3]
+# a[1] = 4
+# print(a)
+# print(b)
