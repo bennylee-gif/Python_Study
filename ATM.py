@@ -47,8 +47,11 @@ while True :
         break
 
     elif menu == 5 :
-        for i in history:
-            print(i)
+        if len(history) == 0:
+            print("거래 내역이 없습니다")
+        else :
+            for i in history:
+                print(i)
         print(f"현재 잔액은 {balance}원입니다.")
     
     else :
