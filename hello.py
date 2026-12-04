@@ -546,22 +546,275 @@ a = {'name':'pay', 'phone':'0119993323', 'birth':'1118'}
 # print(message)
 
 # while 문
-treeHit = 0
-while treeHit < 10:
-    treeHit = treeHit + 1
-    print("나무를 %d번 찍었습니다." %treeHit)
-    if treeHit == 10:
-        print("나무 넘어갑니다.")
+# treeHit = 0
+# while treeHit < 10:
+#     treeHit = treeHit + 1
+#     print("나무를 %d번 찍었습니다." %treeHit)
+#     if treeHit == 10:
+#         print("나무 넘어갑니다.")
 
 # 챗지피티 제안
 # - tree_hit : 파이썬에서 권장하는 변수명 작성 방식(snake_case).
 # - += 1 : 기존 변수에 1을 더하는 복합 대입 연산자.
 # - f"문자열 {변수}" : 문자열 안에 변수를 직접 삽입하는 f-string 문법.
-tree_hit = 0
+# tree_hit = 0
 
-while tree_hit < 10:
-    tree_hit += 1
-    print(f"나무를 {tree_hit}번 찍었습니다.")
+# while tree_hit < 10:
+#     tree_hit += 1
+#     print(f"나무를 {tree_hit}번 찍었습니다.")
 
-    if tree_hit == 10:
-        print("나무 넘어갑니다.")
+#     if tree_hit == 10:
+#         print("나무 넘어갑니다.")
+
+
+# while문
+# prompt = """
+#     1. ADD
+#     2. Del
+#     3. List
+#     4. Quit
+    
+#     Enter number : """
+
+# number = 0
+# while number != 4 :
+#     print(prompt)
+#     number = int(input())
+
+# # 강제로 빠져나오기
+# coffee = 10
+# money = 300
+# while money:
+#     print("돈을 받았으니 커피를 줍니다.")
+#     coffee = coffee - 1
+#     print(f"남은 커피의 양은 {coffee}개입니다")
+#     if coffee == 0:
+#         print("커피가 다 떨어졌습니다. 판매를 중지합니다.")
+#         break
+
+# 커피 자판기(while)
+# coffee.py
+# coffee = 10
+# while True :
+#     money = int(input("돈을 넣어 주세요: "))
+#     if money == 300:
+#         print("커피를 줍니다.")
+#         coffee -= 1
+#     elif money > 300:
+#         print(f"거스름돈 {money-300}을 주고 커피를 줍니다.")
+#         coffee -= 1
+#     else :
+#         print("돈을 다시 돌려주고 커피를 주지 않습니다.")
+#         print(f"남은 커피의 양은 {coffee}개 입니다.")
+#     if coffee == 0 :
+#         print("커피가 다 떨어졌습니다. 판매를 중지합니다.")
+#         break
+
+# juice = 3
+# while True:
+#     money = int(input("돈을 입력하세요: "))
+#     if money == 500 :
+#         print("주스를 1개 줍니다")
+#         juice -= 1
+#     elif money > 500:
+#         print(f"주스를 1개 주고, 거스름돈 {money-500}원을 줍니다.")
+#         juice -= 1
+#     else :
+#         print("돈이 부족해 주스를 주지 않습니다")
+#         print(f"남은 주스는 {juice}개 입니다.")
+#     if juice == 0:
+#         print("판매를 중단합니다")
+#         break
+
+# 간단하게 커피 자판기
+# coffee = 10
+
+# while coffee > 0 :
+#     money = int(input("돈을 넣어주세요 : "))
+
+#     if money == 300:
+#         print("커피 1잔을 내립니다.")
+#         coffee -= 1
+#         print(f"현재 커피는 {coffee}잔 남았습니다.")
+        
+#     elif money > 300:
+#         print(f"커피 1잔과 거스름돈 {money-300}원을 줍니다")
+#         coffee -= 1
+#         print(f"현재 커피는 {coffee}잔 남았습니다.")
+
+#     else:
+#         print("돈을 더 넣어주세요.")
+#         print(f"현재 커피는 {coffee}잔 남았습니다.")
+
+# print("커피가 다 떨어졌어요.")
+
+# while에서 맨처음으로 돌아가기 : continue
+# a = 0
+# while a < 10:
+#     a += 1
+#     if a % 2 == 0: continue
+#     print(a)
+
+# 3의 배수 제외 출력
+# a = 0
+
+# while a < 10:
+#     a += 1
+#     if a % 3 == 0 : continue
+#     print(a)
+
+# 무한루프
+# while True:
+#     print("Ctrl + C를 눌러야 while 문을 빠져나갈 수 있습니다.")
+
+# for문
+# for 변수 in 리스트(또는 튜플, 문자열):
+#   수행할 문장 1
+#   수행할 문장 2
+
+# test_list = ['one', 'two', 'three']
+# for i in test_list:
+#     print(i)
+
+# 튜플 대입과 합계
+# a = [(1, 2), (3, 4), (5, 6)]
+# for(first, last) in a:
+#     print(first+last)
+
+# 합불 판별기
+# marks = [90, 25, 67, 45, 80]
+# for mark in marks:
+#     if mark > 60:
+#         print(f"{mark}점 학생은 합격입니다.")
+#     else:
+#         print(f"{mark}점 학생은 불합격입니다.")
+
+#for문 합격한 사람만 축하 발송 + continue
+# marks = [90, 25, 67, 45, 80]
+# for mark in marks:
+#     if mark > 60:
+#         print(f"축하합니다. {mark}점 학생은 합격입니다.")
+#     else:
+#         continue
+
+# range : 숫자 리스트를 자동으로 만들어줌
+# a = range(10)
+# print(a)
+
+# a = range(1, 11)
+# print(a)
+
+# # for와 range로 1부터 10까지 합계 구하기
+# add = 0
+# for i in range(1, 11):
+#     add += i
+
+# print(add)
+
+# # 60 점 이상 합격
+# marks = [90, 25, 67, 45, 80]
+# for number in range(len(marks)):
+#     if marks[number] < 60 : continue
+#     print(f"{number+1}번 학생 축하드립니다.")
+
+# # continue를 사용하지 않기
+# marks = [90, 25, 67, 45, 80]
+
+# for number in range(len(marks)):
+#     if marks[number] >= 60:
+#         print(f"{number+1}번 학생 축하드립니다.")
+
+# # 리스트를 직접 반복하기
+# marks = [90, 25, 67, 45, 80]
+
+# for score in marks:
+#     if score >= 60:
+#         print("축하드립니다.")
+
+# 구구단 출력
+# for i in range(2, 10):
+#     for j in range(1, 10):
+#         print(i*j, end = " ")
+#     print('') # 한줄 띄우기
+
+# # 리스트 내포 사용하기 전
+# a = [1, 2, 3, 4]
+# result = []
+# for num in a:
+#     result.append(num*3) # a값에 3 곱해서 result에 넣기
+# print(result)
+
+# # 리스트 내포 사용
+# a = [1, 2, 3, 4]
+# result = [num * 3 for num in a]
+# print(result)
+
+# # 짝수만 넣고 싶다면 if
+# a = [1, 2, 3, 4]
+# # [표현식 for 항목 in 반복할 곳 if 조건]
+# result = [num * 3 
+#           for num in a 
+#           if num % 2 == 0]
+# print(result)
+
+# # for 여러 개 사용하기
+# result = [ x*y
+#           for x in range(2, 10)
+#           for y in range(1, 10)]
+# print(result)
+
+# 연습문제 1번
+# a = "Life is too short, you need python"
+
+# if "wife" in a : print("wife")  #없음
+# elif "python" in a and "you" not in a : print("python") # True and False = False
+# elif "shirt" not in a : print("shirt") # shirt
+# elif "need" in a : print("need") # need
+# else: print("none")
+
+# shirt 만 출력
+
+# 2번
+# result = 0
+# i = 1
+
+# while i <= 1000:
+#     if i % 3 == 0 :
+#         result = result + i
+#     i = i + 1
+
+# print(result)
+
+# # 3번
+# i = 0
+# while True :
+#     i += 1
+#     if i > 5 : break
+#     print("*"*i)
+
+# # 4번 1~100까지 출력 for
+# for i in range(1, 101) :
+#     print
+
+# # 5번 중간고사 점수
+# A = [70, 60, 55, 75, 95, 90, 80, 80, 85, 100]
+# total = 0
+# for score in A:
+#     total += score
+# average = total / (len(A))
+# print(average)
+
+# 6번 홀수에만 2를 곱하기
+numbers = [1, 2, 3, 4, 5]
+result = []
+
+for n in numbers :
+    if n % 2 == 1:
+        result.append(n*2)
+
+print(result)
+
+# 리스트 내포로
+numbers = [1, 2, 3, 4, 5]
+result = [n*2 for n in numbers if n % 2 == 1]
+print(result)
