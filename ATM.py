@@ -15,13 +15,20 @@ while True :
 
     elif menu == 2:
         deposit = int(input("입금할 금액: "))
-        print("입금이 완료되었습니다.")
-        balance += deposit
-        print(f"현재 잔액은 {balance}원입니다.")
+        if deposit <= 0 :
+            print("잘못된 거래 금액입니다.")
+            continue
+        else :
+            print("입금이 완료되었습니다.")
+            balance += deposit
+            print(f"현재 잔액은 {balance}원입니다.")
 
     elif menu == 3:
         withdrawal = int(input("출금할 금액: "))
-        if balance >= withdrawal :
+        if withdrawal <= 0 :
+            print("잘못된 거래 금액입니다.")
+            continue
+        elif balance >= withdrawal :
             print("출금이 완료되었습니다.")
             balance -= withdrawal
             print(f"현재 잔액은 {balance}원입니다.")
