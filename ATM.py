@@ -21,9 +21,13 @@ while True :
 
     elif menu == 3:
         withdrawal = int(input("출금할 금액: "))
-        print("출금이 완료되었습니다.")
-        balance -= withdrawal
-        print(f"현재 잔액은 {balance}원입니다.")
+        if balance >= withdrawal :
+            print("출금이 완료되었습니다.")
+            balance -= withdrawal
+            print(f"현재 잔액은 {balance}원입니다.")
+        else :
+            print("잔액이 부족합니다")
+            print(f"현재 잔액은 {balance}원입니다.")
 
     elif menu == 4 :
         print("ATM 이용을 종료합니다.")
