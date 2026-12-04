@@ -24,7 +24,6 @@ if correct_password != input_password :
             failed_attempts += 1
             continue
         else :
-            print("인증에 성공했습니다.")
             break
 
 if correct_password == input_password and failed_attempts < 3 :
