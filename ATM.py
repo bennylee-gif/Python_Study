@@ -1,4 +1,4 @@
-initial_balance = 10000
+balance = 10000
 
 prompt = """===== 나의 ATM =====
 1. 잔액 조회
@@ -11,22 +11,25 @@ while True :
     menu = int(input("메뉴를 선택하세요: "))
 
     if menu == 1:
-        balance = initial_balance
         print(f"현재 잔액은 {balance}원입니다.")
 
     elif menu == 2:
         deposit = int(input("입금할 금액: "))
         print("입금이 완료되었습니다.")
-        balance = initial_balance + deposit
+        balance += deposit
         print(f"현재 잔액은 {balance}원입니다.")
 
     elif menu == 3:
         withdrawal = int(input("출금할 금액: "))
         print("출금이 완료되었습니다.")
-        balance = initial_balance - withdrawal
+        balance -= withdrawal
         print(f"현재 잔액은 {balance}원입니다.")
+
+    elif menu == 4 :
+        print("ATM 이용을 종료합니다.")
+        break
     
     else :
-        print("ATM 이용을 종료합니다.")
-        breakpoint
+        print("잘못된 메뉴입니다.")
+        
 
