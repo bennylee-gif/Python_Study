@@ -5,7 +5,10 @@ prompt = """===== 나의 ATM =====
 2. 입금
 3. 출금
 4. 종료
+5. 거래 내역 조회
 """
+
+history = []
 
 while True :
     print(prompt)
@@ -23,6 +26,7 @@ while True :
             print("입금이 완료되었습니다.")
             balance += deposit
             print(f"현재 잔액은 {balance}원입니다.")
+            history.append(f"입금: {deposit}")
 
     elif menu == 3:
         withdrawal = int(input("출금할 금액: "))
@@ -33,6 +37,7 @@ while True :
             print("출금이 완료되었습니다.")
             balance -= withdrawal
             print(f"현재 잔액은 {balance}원입니다.")
+            history.append(f"출금: {withdrawal}")
         else :
             print("잔액이 부족합니다")
             print(f"현재 잔액은 {balance}원입니다.")
@@ -40,6 +45,11 @@ while True :
     elif menu == 4 :
         print("ATM 이용을 종료합니다.")
         break
+
+    elif menu == 5 :
+        for i in history:
+            print(i)
+        print(f"현재 잔액은 {balance}원입니다.")
     
     else :
         print("잘못된 메뉴입니다.")
