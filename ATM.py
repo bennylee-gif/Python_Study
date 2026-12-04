@@ -1,4 +1,5 @@
 balance = 10000
+pw = "0123" #실습용 비밀번호
 
 prompt = """===== 나의 ATM =====
 1. 잔액 조회
@@ -9,6 +10,14 @@ prompt = """===== 나의 ATM =====
 """
 
 history = []
+
+password = input("비밀번호를 입력하세요: ")
+if pw != password :
+    print("인증에 실패했습니다.")
+    continue
+else:
+    print("인증에 실패했습니다.")
+    
 
 while True :
     print(prompt)
