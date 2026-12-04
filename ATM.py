@@ -4,7 +4,8 @@ prompt = """===== 나의 ATM =====
 1. 잔액 조회
 2. 입금
 3. 출금
-4. 종료"""
+4. 종료
+"""
 
 while True :
     print(prompt)
