@@ -496,3 +496,72 @@ a = {'name':'pay', 'phone':'0119993323', 'birth':'1118'}
 # a[1] = 4
 # print(a)
 # print(b)
+
+# money = True
+# if money:
+#     print("택시를 타고 가라")
+# else :
+#     print("걸어가라")
+
+# 비교 연산자
+# x < y
+# x > y
+# x == y
+# x != y
+# x >= y
+# x <= y
+
+# 조건 : and, or, not
+# x in 리스트, 튜플, 문자열 / x not in
+
+# 연습문제
+# pocket = ['paper', 'cellphone', 'money']
+# if 'card' in pocket :
+#     print("버스를 타고 가라")
+# else :
+#     print("걸어가라")
+
+# if 'money' in pocket:
+#     pass
+# else:
+#     print("카드를 꺼내라")
+
+# pocket = ['paper', 'cellphone']
+# card = False
+# if 'money' in pocket:
+#     print('택시를 타고 가라')
+# elif card :
+#     print('택시를 타고 가라')
+# else :
+#     print('걸어가라')
+
+# score = 70
+# if score >= 60:
+#     message = "success"
+# else:
+#     message = "failure"
+
+# # 조건부 표현식
+# message = "success" if score >= 60 else "failure"
+# print(message)
+
+# while 문
+treeHit = 0
+while treeHit < 10:
+    treeHit = treeHit + 1
+    print("나무를 %d번 찍었습니다." %treeHit)
+    if treeHit == 10:
+        print("나무 넘어갑니다.")
+
+# 챗지피티 제안
+# - tree_hit : 파이썬에서 권장하는 변수명 작성 방식(snake_case).
+# - += 1 : 기존 변수에 1을 더하는 복합 대입 연산자.
+# - f"문자열 {변수}" : 문자열 안에 변수를 직접 삽입하는 f-string 문법.
+tree_hit = 0
+
+while tree_hit < 10:
+    tree_hit += 1
+    print(f"나무를 {tree_hit}번 찍었습니다.")
+
+    if tree_hit == 10:
+        print("나무 넘어갑니다.")
