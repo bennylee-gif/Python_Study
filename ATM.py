@@ -25,14 +25,24 @@ if correct_password == input_password and failed_attempts < 3 :
     print("인증에 성공했습니다.")
     while True :
         print(prompt)
+        
         try :
             menu = int(input("메뉴를 선택하세요: "))
+            
+        except ValueError :
+            print("숫자를 입력해주세요")
+            continue
 
         if menu == 1:
             print(f"현재 잔액은 {balance}원입니다.")
 
         elif menu == 2:
-            deposit = int(input("입금할 금액: "))
+            try :
+                deposit = int(input("입금할 금액: "))
+            except ValueError:
+                print("숫자를 입력해주세요")
+                continue
+            
             if deposit <= 0 :
                 print("잘못된 거래 금액입니다.")
                 continue
@@ -43,7 +53,12 @@ if correct_password == input_password and failed_attempts < 3 :
                 history.append(f"입금: {deposit}")
 
         elif menu == 3:
-            withdrawal = int(input("출금할 금액: "))
+            try :
+                withdrawal = int(input("출금할 금액: "))
+            except ValueError:
+                print("숫자를 입력해주세요")
+                continue
+            
             if withdrawal <= 0 :
                 print("잘못된 거래 금액입니다.")
                 continue
