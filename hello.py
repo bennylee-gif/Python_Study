@@ -170,7 +170,7 @@
 # print(len(a))
 
 # 값 수정하기
-a = [1, 2, 3]
+# a = [1, 2, 3]
 # a[2] = 4
 # print(a)
 
@@ -804,17 +804,17 @@ a = {'name':'pay', 'phone':'0119993323', 'birth':'1118'}
 # average = total / (len(A))
 # print(average)
 
-# 6번 홀수에만 2를 곱하기
-numbers = [1, 2, 3, 4, 5]
-result = []
+# # 6번 홀수에만 2를 곱하기
+# numbers = [1, 2, 3, 4, 5]
+# result = []
 
-for n in numbers :
-    if n % 2 == 1:
-        result.append(n*2)
+# for n in numbers :
+#     if n % 2 == 1:
+#         result.append(n*2)
 
-print(result)
+# print(result)
 
-# 리스트 내포로
-numbers = [1, 2, 3, 4, 5]
-result = [n*2 for n in numbers if n % 2 == 1]
-print(result)
+# # 리스트 내포로
+# numbers = [1, 2, 3, 4, 5]
+# result = [n*2 for n in numbers if n % 2 == 1]
+# print(result)

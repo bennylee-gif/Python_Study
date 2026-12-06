@@ -12,25 +12,21 @@ prompt = """===== 나의 ATM =====
 history = []
 failed_attempts = 0 # 인증횟수 제한
 
-input_password = input("비밀번호를 입력하세요: ")
-if correct_password != input_password :
-    print("인증에 실패했습니다.")
-    failed_attempts += 1
-
-    while failed_attempts < 3:
-        input_password = input("비밀번호를 입력하세요: ")
-        if correct_password != input_password :
-            print("인증에 실패했습니다.")
-            failed_attempts += 1
-            continue
-        else :
-            break
+while failed_attempts < 3:
+    input_password = input("비밀번호를 입력하세요: ")
+    if correct_password != input_password :
+        print("인증에 실패했습니다.")
+        failed_attempts += 1
+        continue
+    else :
+        break
 
 if correct_password == input_password and failed_attempts < 3 :
     print("인증에 성공했습니다.")
     while True :
         print(prompt)
-        menu = int(input("메뉴를 선택하세요: "))
+        try :
+            menu = int(input("메뉴를 선택하세요: "))
 
         if menu == 1:
             print(f"현재 잔액은 {balance}원입니다.")
